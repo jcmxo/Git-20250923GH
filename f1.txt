@@ -1,0 +1,5 @@
+total 0
+drwxrwxrwx 1 root root 4096 Sep 23 18:11 ./
+drwxrwxrwx 1 root root 4096 Sep 23 18:02 ../
+drwxrwxrwx 1 root root 4096 Sep 23 18:02 .git/
+-rwxrwxrwx 1 root root    0 Sep 23 18:11 f1.txt*
